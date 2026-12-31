@@ -10,6 +10,13 @@
 
 ---
 
+<a href="https://gitscore.live/sindresorhus">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/sindresorhus?style=card&theme=dark" />
+    <img src="https://gitscore.live/api/badge/sindresorhus?style=card" alt="GitScore for sindresorhus" />
+  </picture>
+</a>
+
 ### 🛠️ Tech Stack
 - **Frontend:** ReactJS, TailwindCSS, HTML, CSS, JavaScript  
 - **Backend:** NodeJS, ExpressJS, Python  
