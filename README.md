@@ -10,10 +10,10 @@
 
 ---
 
-<a href="https://gitscore.live/sindresorhus">
+<a href="https://gitscore.live/RevanthkumarYallanuru">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/sindresorhus?style=card&theme=dark" />
-    <img src="https://gitscore.live/api/badge/sindresorhus?style=card" alt="GitScore for sindresorhus" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/RevanthkumarYallanuru?style=card&theme=dark" />
+    <img src="https://gitscore.live/api/badge/RevanthkumarYallanuru?style=card" alt="GitScore for RevanthkumarYallanuru" />
   </picture>
 </a>
 
